@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Empresarial - Daniel's Fashion</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR IGUAL QUE INDEX -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo1.png" alt="Logo" height="100" class="me-2">
+    </a>            
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-3">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html#inicio"><i class="fas fa-home"></i> Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="index.html#categorias"><i class="fas fa-tshirt"></i> Colección</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="index.html#nosotros"><i class="fas fa-users"></i> Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="formulario.php"><i class="fas fa-envelope"></i> Contáctanos</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link mx-3" href="blog.html">
+            <i class="fas fa-pen-nib"></i> Blog Empresarial
+        </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle mx-3" href="#" role="button" data-bs-toggle="dropdown">
+            <i class="fas fa-globe"></i> Idioma
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html"><i class="fas fa-flag"></i> Español</a></li>
+            <li><a class="dropdown-item" href="indexING.html"><i class="fas fa-flag-usa"></i> Inglés</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- BLOG -->
+  <div class="container section-with-navbar">
+  <h1 class="text-center mb-5 fw-bold">Blog Empresarial</h1>
+  <div class="row g-5">
+    <!-- Artículo 1 -->
+    <div class="col-md-4">
+      <div class="card blog-card">
+        <img src="img/blog1.jpg" class="blog-image" alt="Moda Sostenible">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Moda Sostenible</h5>
+          <span class="badge bg-success mb-2">Sostenibilidad</span>
+          <p class="card-text">Descubre cómo en Daniel's Fashion promovemos prácticas responsables y amigables con el planeta.</p>
+          <button class="btn btn-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modal1">
+            <i class="fas fa-book-open me-1"></i> Leer más
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Artículo 2 -->
+    <div class="col-md-4">
+      <div class="card blog-card">
+        <img src="img/blog2.jpeg" class="blog-image" alt="Tendencias 2025">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Tendencias 2025</h5>
+          <span class="badge bg-info mb-2">Tendencias</span>
+          <p class="card-text">Te contamos lo que viene este año en diseño, texturas, colores y estilos destacados.</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal2">
+            <i class="fas fa-lightbulb me-1"></i> Leer más
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Artículo 3 -->
+    <div class="col-md-4">
+      <div class="card blog-card">
+        <img src="img/blog3.jpeg" class="blog-image" alt="Nuestra Historia">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Nuestra Historia</h5>
+          <span class="badge bg-warning text-dark mb-2">Detrás de escena</span>
+          <p class="card-text">Conoce cómo nació Daniel’s Fashion y el corazón detrás de cada colección.</p>
+          <button class="btn btn-warning btn-sm text-white" data-bs-toggle="modal" data-bs-target="#modal3">
+            <i class="fas fa-heart me-1"></i> Leer más
+          </button>
+        </div>
+      </div>
+    </div>
+
+<!-- Artículo 4 -->
+<div class="col-md-4">
+  <div class="card blog-card">
+    <img src="img/blog4.jpeg" class="blog-image" alt="Diseño Mexicano">
+    <div class="card-body">
+      <h5 class="card-title fw-bold">Diseño Mexicano Contemporáneo</h5>
+      <span class="badge bg-danger mb-2">Cultura</span>
+      <p class="card-text">Una mirada a cómo el diseño nacional inspira las nuevas colecciones.</p>
+      <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modal4">
+        <i class="fas fa-star me-1"></i> Leer más
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Artículo 5 -->
+<div class="col-md-4">
+  <div class="card blog-card">
+    <img src="img/blog5.jpeg" class="blog-image" alt="Consejos de estilo">
+    <div class="card-body">
+      <h5 class="card-title fw-bold">Consejos para Definir tu Estilo</h5>
+      <span class="badge bg-secondary mb-2">Estilo</span>
+      <p class="card-text">Descubre cómo encontrar una identidad de moda auténtica y duradera.</p>
+      <button class="btn btn-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modal5">
+        <i class="fas fa-user-alt me-1"></i> Leer más
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Artículo 6 -->
+    <div class="col-md-4">
+      <div class="card blog-card">
+        <img src="img/blog6.jpeg" class="blog-image" alt="Moda Inclusiva">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Moda Inclusiva para Todos</h5>
+          <span class="badge bg-info text-dark mb-2">Inclusión</span>
+          <p class="card-text">Cómo la moda se abre paso hacia una mayor diversidad y representación.</p>
+          <button class="btn btn-info btn-sm text-white" data-bs-toggle="modal" data-bs-target="#modal6">
+            <i class="fas fa-universal-access me-1"></i> Leer más
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODALES -->
+
+<!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0 position-relative">
+      <div class="modal-header bg-dark text-white rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-leaf me-2 text-success"></i> Nuestro Compromiso con la Moda Sostenible
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <blockquote class="blockquote border-start border-success ps-3 fst-italic mb-3">
+          “La sostenibilidad es el hilo invisible que une cada prenda de nuestra colección.”
+        </blockquote>
+        <p>En Daniel's Fashion creemos que la moda puede ser hermosa y responsable. Utilizamos materiales reciclados, empaques biodegradables y colaboramos con talleres que respetan los derechos humanos.</p>
+        <p>Además, diseñamos prendas duraderas para que tu estilo evolucione sin necesidad de consumir en exceso. Cada pieza representa nuestro compromiso con un futuro más limpio.</p>
+        <p>Gracias por vestir con conciencia. Cada compra es un paso hacia un mundo mejor.</p>
+      </div>
+      <!-- Botón compartir flotante -->
+      <button type="button" class="btn-share-modal" title="Compartir">
+        <i class="fas fa-share"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0">
+      <div class="modal-header bg-primary text-white rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-lightbulb me-2 text-warning"></i> Tendencias Actuales en Moda
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p>Esta temporada, predominan los tonos tierra, telas fluidas, estampados botánicos y el estilo "minimalista rebelde".</p>
+        <p>Las siluetas sueltas y los materiales reciclados están redefiniendo la elegancia moderna. En Daniel's Fashion, reinterpretamos estas tendencias con autenticidad y diseño responsable.</p>
+        <p>No se trata solo de vestir, sino de expresarte. ¿Qué historia contará tu look hoy?</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0">
+      <div class="modal-header bg-warning text-dark rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-book-open me-2"></i> Historia y Filosofía de Daniel's Fashion
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p>Daniel's Fashion nació en 2003 con un solo objetivo: crear ropa con alma. Lo que comenzó como un pequeño taller se ha convertido en una marca que prioriza la autenticidad, la diversidad y la sostenibilidad.</p>
+        <p>Cada prenda refleja nuestras raíces, cultura y pasión por el diseño consciente. Nuestros clientes no solo eligen moda, eligen valores.</p>
+        <div class="alert alert-light border-start border-primary shadow-sm mt-3">
+          <i class="fas fa-user me-2 text-primary"></i>
+          “Me encantan sus diseños, siento que cada pieza tiene intención y calidad.” – Laura V.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0">
+      <div class="modal-header bg-danger text-white rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-star me-2"></i> Diseño Mexicano Contemporáneo
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p>Desde Oaxaca hasta Guadalajara, el diseño mexicano ha evolucionado mezclando tradición con modernidad. Bordados ancestrales se reinterpretan con siluetas urbanas y materiales reciclados.</p>
+        <p>En Daniel's Fashion valoramos el talento local y colaboramos con diseñadores emergentes que ponen a México en el mapa de la moda global.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 5 -->
+<div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0">
+      <div class="modal-header bg-secondary text-white rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-user-alt me-2"></i> Consejos para Definir tu Estilo
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <ul>
+          <li><strong>Conócete:</strong> Tu estilo debe reflejar tu personalidad, valores y entorno.</li>
+          <li><strong>Experimenta:</strong> No tengas miedo de probar nuevas prendas, colores o combinaciones.</li>
+          <li><strong>Invierte con intención:</strong> Opta por piezas versátiles y de calidad antes que cantidad.</li>
+        </ul>
+        <p>Tu estilo es tu voz visual. ¡Haz que cuente!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 6 -->
+<div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="modal6Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content shadow-lg rounded-4 border-0">
+      <div class="modal-header bg-info text-white rounded-top">
+        <h5 class="modal-title">
+          <i class="fas fa-universal-access me-2"></i> Moda Inclusiva para Todos
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p>La moda debe adaptarse a todos los cuerpos, géneros y estilos de vida. En Daniel's Fashion trabajamos para crear colecciones inclusivas, con tallas extendidas y diseños accesibles.</p>
+        <p>Queremos que cada persona se sienta representada, cómoda y auténtica con lo que lleva puesto.</p>
+        <p><em>La moda no tiene límites, y la inclusión tampoco debería tenerlos.</em></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- COMENTARIOS PUBLICADOS -->
+<section class="container my-5">
+  <div class="bg-white rounded-4 shadow p-4">
+    <h2 class="text-center mb-4"><i class="fas fa-user-friends text-secondary me-2"></i>Comentarios recientes</h2>
+    
+    <div class="mb-4 border-start border-3 border-primary ps-3">
+      <div class="d-flex align-items-center mb-2">
+        <img src="https://i.pravatar.cc/50?img=1" alt="Usuario 1" class="rounded-circle me-3">
+        <div>
+          <strong>Laura Martínez</strong>
+          <div class="text-muted small">08 de julio de 2025</div>
+        </div>
+      </div>
+      <p>¡Me encantó la nueva colección! La calidad de las telas y los diseños son increíbles. Definitivamente seguiré comprando aquí.</p>
+    </div>
+
+    <div class="mb-4 border-start border-3 border-success ps-3">
+      <div class="d-flex align-items-center mb-2">
+        <img src="https://i.pravatar.cc/50?img=5" alt="Usuario 2" class="rounded-circle me-3">
+        <div>
+          <strong>Daniel Gómez</strong>
+          <div class="text-muted small">06 de julio de 2025</div>
+        </div>
+      </div>
+      <p>La atención al cliente fue excelente. Me ayudaron a elegir la talla perfecta. ¡Gracias por todo!</p>
+    </div>
+
+    <div class="border-start border-3 border-warning ps-3">
+      <div class="d-flex align-items-center mb-2">
+        <img src="https://i.pravatar.cc/50?img=12" alt="Usuario 3" class="rounded-circle me-3">
+        <div>
+          <strong>Karina Pérez</strong>
+          <div class="text-muted small">03 de julio de 2025</div>
+        </div>
+      </div>
+      <p>¡Amo el estilo urbano que manejan! Me siento identificada con cada prenda. La entrega fue muy rápida también.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN DE COMENTARIOS -->
+<section class="container my-5">
+  <div class="bg-light p-5 rounded-4 shadow">
+    <h2 class="text-center mb-4"><i class="fas fa-comments text-primary me-2"></i>Deja tu comentario</h2>
+    
+    <form>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
+        </div>
+        <div class="col-md-6">
+          <label for="correo" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="correo" placeholder="tucorreo@example.com">
+        </div>
+        <div class="col-12">
+          <label for="comentario" class="form-label">Comentario</label>
+          <textarea class="form-control" id="comentario" rows="4" placeholder="Escribe tu comentario aquí..."></textarea>
+        </div>
+        <div class="col-12 text-end">
+          <button type="submit" class="btn btn-primary shadow">
+            <i class="fas fa-paper-plane me-1"></i> Enviar Comentario
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p>&copy; 2025 Daniel's Fashion. Todos los derechos reservados.</p>
+    <p>
+      <a href="https://www.instagram.com/urbanshop1992/?hl=es" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/groups/480207488103249" class="text-white mx-2"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/7771548473" class="text-white mx-2"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </p>
+  </div>
+</footer>
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel's Fashion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Barra de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/logo1.png" alt="Logo" height="100" class="me-2">
+                <!--Daniel's Fashion-->
+            </a>            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#inicio">
+                            <i class="fas fa-home"></i> Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="index.html#categorias" id="coleccion">
+                            <i class="fas fa-tshirt"></i> Colección
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="index.html#nosotros">
+                            <i class="fas fa-users"></i> Nosotros
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="formulario.php">
+                            <i class="fas fa-envelope"></i> Contáctanos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="blog.html">
+                        <i class="fas fa-pen-nib"></i> Blog Empresarial
+                    </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle mx-3" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-globe"></i> Idioma
+                        </a>
+                        <script src="https://cdn.userway.org/widget.js" data-account="kjnkkEfZx0"></script>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="index.html"><i class="fas fa-flag"></i> Español</a></li>
+                            <li><a class="dropdown-item" href="indexING.html"><i class="fas fa-flag-usa"></i> Inglés</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Imagen -->
+    <section id="inicio" class="hero d-flex align-items-center">
+        <div class="container text-center text-white">
+            <h1 class="display-1 fw-bold">Tendencias que te hacen brillar</h1>
+            <p class="lead">Descubre las últimas tendencias en moda.</p>
+        </div>
+    </section>
+
+    <!-- Sección Ropa más Vendida -->
+    <section id="categorias" class="categorias py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Colecciones</h2>
+            <div class="row g-4 d-flex justify-content-center">
+                <div class="col-md-4 categoria-card" data-target="mas-vendido-hombres">
+                    <div class="card h-100 shadow">
+                        <img src="img/hombres.jpg" class="card-img-top" alt="Ropa para Hombres">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold">Hombres</h3>
+                            <p class="card-text">Estilo moderno y sofisticado para él.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 categoria-card" data-target="mas-vendido-mujeres">
+                    <div class="card h-100 shadow">
+                        <img src="img/mujeres.jpg" class="card-img-top" alt="Ropa para Mujeres">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold">Mujeres</h3>
+                            <p class="card-text">Elegancia y tendencia para ella.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Lo Más Vendido Mujer (Oculto) -->
+    <section id="mas-vendido-mujeres" class="mas-vendido py-6" style="display: none; padding-top: 100px; margin-bottom: 100px;">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-uppercase" style="color: #000000; font-size: 2.5rem;">
+                Lo Más Vendido - Mujeres
+            </h2>
+            <div class="row g-4 mt-5">
+                <!-- Producto 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM1.jpg" class="card-img-top img-fluid" alt="Producto 1">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-primary">Blusa Básica</h3>
+                            <p class="card-text text-muted">
+                                Blusa de algodón para mujer, disponible en varios colores.
+                            </p>
+                            <p class="fw-bold text-success">$250.00 MXN</p>
+                            <button class="btn btn-dark px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM2.jpg" class="card-img-top img-fluid" alt="Producto 2">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-danger">Vestido Elegante</h3>
+                            <p class="card-text text-muted">
+                                Vestido de noche para mujer, ideal para ocasiones especiales.
+                            </p><p class="fw-bold text-success">$450.00 MXN</p>
+                            <button class="btn btn-danger px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM3.jpg" class="card-img-top img-fluid" alt="Producto 3">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-warning">Chaqueta de Cuero</h3>
+                            <p class="card-text text-muted">
+                                Chaqueta de cuero corta para mujer, estilo clásico.
+                            </p>
+                            <p class="fw-bold text-success">$500.00 MXN</p>
+                            <button class="btn btn-warning px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM4.jpg" class="card-img-top img-fluid" alt="Producto 4">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-success">Falda tableada</h3>
+                            <p class="card-text text-muted">
+                                Falda tableada moderna y cómoda para un look casual.
+                            </p>
+                            <p class="fw-bold text-success">$150.00 MXN</p>
+                            <button class="btn btn-success px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM5.webp" class="card-img-top img-fluid" alt="Producto 5">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-info">Jeans Clásicos</h3>
+                            <p class="card-text text-muted">
+                                Pantalón de mezclilla de alta calidad, cómodo y versátil.
+                            </p><p class="fw-bold text-success">$300.00 MXN</p>
+                            <button class="btn btn-info px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoM6.jpg" class="card-img-top img-fluid" alt="Producto 6">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-secondary">Top de tirantes</h3>
+                            <p class="card-text text-muted">
+                                Top de tirantes blanco. Modelo con escote en V y abertura con botones en la parte superior.
+                            </p><p class="fw-bold text-success">$200.00 MXN</p>
+                            <button class="btn btn-secondary px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Lo Más Vendido Hombre (Oculto) -->
+    <section id="mas-vendido-hombres" class="mas-vendido py-6" style="display: none; padding-top: 100px; margin-bottom: 100px;">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-uppercase" style="color: #000000; font-size: 2.5rem;">
+                Lo Más Vendido - Hombres
+            </h2>
+            <div class="row g-4 mt-5">
+                <!-- Producto 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH1.jpg" class="card-img-top img-fluid" alt="Producto 1">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-primary">Camiseta Básica</h3>
+                            <p class="card-text text-muted">
+                                Camiseta de algodón para hombre, disponible en varios colores.
+                            </p>
+                            <p class="fw-bold text-success">$99.00 MXN</p>
+                            <button class="btn btn-dark px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH2.jpeg" class="card-img-top img-fluid" alt="Producto 2">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-danger">Pantalón de Vestir</h3>
+                            <p class="card-text text-muted">
+                                Pantalón de vestir, ideal para ocasiones especiales.
+                            </p>
+                            <p class="fw-bold text-success">$400.00 MXN</p>
+                            <button class="btn btn-danger px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH3.webp" class="card-img-top img-fluid" alt="Producto 3">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-warning">Chaqueta de Cuero</h3>
+                            <p class="card-text text-muted">
+                                Chaqueta de cuero genuino para hombre, estilo clásico.
+                            </p>
+                            <p class="fw-bold text-success">$500.00 MXN</p>
+                            <button class="btn btn-warning px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH4.webp" class="card-img-top img-fluid" alt="Producto 4">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-success">Playera Polo Regular</h3>
+                            <p class="card-text text-muted">
+                                Playera polo en tejido suave y fino, hecha de algodón y seda.
+                            </p>
+                            <p class="fw-bold text-success">$250.00 MXN</p>
+                            <button class="btn btn-success px-4 py-2 mt-2">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH5.webp" class="card-img-top img-fluid" alt="Producto 5">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-info">Jeans Clásicos</h3>
+                            <p class="card-text text-muted">
+                                Pantalón de mezclilla de alta calidad, cómodo y versátil.
+                            </p>
+                            <p class="fw-bold text-success">$250.00 MXN</p>
+                            <button class="btn btn-info px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden producto-card">
+                        <img src="img/productoH6.webp" class="card-img-top img-fluid" alt="Producto 6">
+                        <div class="card-body text-center">
+                            <h3 class="card-title fw-bold text-secondary">Chamarra Regular de Cuero</h3>
+                            <p class="card-text text-muted">
+                                Chamarra corta de cuero. Modelo con cuello clásico y zíper al frente.
+                            </p>
+                            <p class="fw-bold text-success">$300.00 MXN</p>
+                            <button class="btn btn-secondary px-4 py-2 mt-2 text-white">Comprar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const categoriaCards = document.querySelectorAll(".categoria-card");
+
+            categoriaCards.forEach(card => {
+                card.addEventListener("click", function () {
+                    // Oculta todas las secciones de "Lo Más Vendido"
+                    document.querySelectorAll(".mas-vendido").forEach(section => {
+                        section.style.display = "none";
+                    });
+
+                    // Obtiene la sección que se debe mostrar
+                    const targetId = this.getAttribute("data-target");
+                    const targetSection = document.getElementById(targetId);
+
+                    if (targetSection) {
+                        targetSection.style.display = "block";
+                        targetSection.scrollIntoView({ behavior: "smooth" });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="nosotros py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Nosotros</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="img/nosotros.jpg" class="img-fluid rounded" alt="Nosotros">
+                </div>
+                <div class="col-md-6">
+                    <!-- Contenedor para el contenido dinámico -->
+                    <div id="contenido-dinamico">
+                        <p class="lead"></p>
+                    </div>
+                    <!-- Botones en la parte superior -->
+                    <div class="text-center mb-5">
+                        <button onclick="mostrarContenido('acerca', this)" class="btn btn-secondary btn-lg mx-2 rounded-pill shadow-sm btn-custom">Acerca de</button>
+                        <button onclick="mostrarContenido('mision', this)" class="btn btn-outline-secondary btn-lg mx-2 rounded-pill shadow-sm btn-custom">Misión</button>
+                        <button onclick="mostrarContenido('vision', this)" class="btn btn-outline-secondary btn-lg mx-2 rounded-pill shadow-sm btn-custom">Visión</button>
+                        <button onclick="mostrarContenido('valores', this)" class="btn btn-outline-secondary btn-lg mx-2 rounded-pill shadow-sm btn-custom">Valores</button>
+                    </div>
+
+        <!-- Sección donde se mostrará el contenido -->
+    </section>
+
+    <script>
+        function mostrarContenido(seccion, boton) {
+            const contenidoDinamico = document.getElementById('contenido-dinamico');
+            let contenido = '';
+
+            switch (seccion) {
+                case 'acerca':
+                    contenido = `<p class="lead">En Daniel's Fashion, creemos que la moda es más que ropa; es una forma de expresión y un reflejo de quiénes somos. Fundada en 2003, nuestra marca nació con el propósito de ofrecer prendas que combinen estilo, calidad y responsabilidad. Nos inspiramos en las últimas tendencias, pero, siempre con un enfoque en la sostenibilidad y la ética. Cada prenda que creamos está diseñada para acompañarte en cada momento de tu vida, desde lo casual hasta lo elegante, sin comprometer nuestros valores. En Daniel's Fashion, no solo vestimos cuerpos, sino que vestimos sueños y actitudes.</p>`;
+                    break;
+                case 'mision':
+                    contenido = `<p class="lead">En Daniel's Fashion, nos dedicamos a diseñar y ofrecer prendas de alta calidad que combinen tendencias modernas con un enfoque sostenible. Nuestro objetivo es vestir a hombres y mujeres que buscan expresar su personalidad a través de un estilo único, mientras promovemos prácticas éticas y respetuosas con el medioambiente.</p>`;
+                    break;
+                case 'vision':
+                    contenido = `<p class="lead">Ser reconocidos a nivel global como una marca de moda innovadora y sostenible, que inspire confianza, elegancia y autenticidad en cada prenda, convirtiéndonos en un referente de estilo y responsabilidad social en la industria de la moda.</p>`;
+                    break;
+                case 'valores':
+                    contenido = `<p class="lead">En Daniel´s Fashion, nos guiamos por valores que definen quiénes somos y cómo queremos impactar en el mundo. Creemos en la calidad excepcional, ofreciendo prendas confeccionadas con los mejores materiales para que cada pieza sea duradera y confortable. Nos comprometemos con la sostenibilidad consciente. Celebramos la autenticidad y la diversidad, diseñando para todos los cuerpos y estilos. Finalmente, nuestro compromiso ético y social nos impulsa a trabajar con transparencia, respetando los derechos humanos. No solo creamos ropa, construimos un legado de responsabilidad, estilo y autenticidad.</p>`;
+                    break;
+                default:
+                    contenido = `<p class="lead"></p>`;
+                    break;
+            }
+
+            contenidoDinamico.innerHTML = contenido;
+
+            // Remover la clase active de todos los botones
+            document.querySelectorAll('.btn-custom').forEach(btn => {
+                btn.classList.remove('btn-secondary');
+                btn.classList.add('btn-outline-secondary');
+            });
+
+            // Agregar clase active al botón seleccionado
+            boton.classList.remove('btn-outline-secondary');
+            boton.classList.add('btn-secondary');
+        }
+    </script>
+
+    <!-- Enlace página web -->
+    <div class="text-center mt-5 py-5 bg-light rounded-3">
+        <h3 class="mb-4">Página de  interés</h3>
+        <a href="https://sensational-sfogliatella-05cefa.netlify.app/" class="btn btn-info btn-lg py-3 px-5 border-2 border-white shadow btn-custom" target="_blank">
+            <i class="fas fa-external-link-alt me-2"></i> Visita
+        </a>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; Daniel's Fashion. Todos los derechos reservados.</p>
+            <p>Síguenos en:
+                <a href="https://www.instagram.com/urbanshop1992/?hl=es" class="text-white mx-2">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/groups/480207488103249" class="text-white mx-2">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </p>
+            <p>
+                <a href="https://wa.me/7771548473" class="text-white mx-2">
+                    <i class="fab fa-whatsapp"></i> WhatsApp: 7771548473
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y dependencias -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS danielsfashion;
+USE danielsfashion;
+
+CREATE TABLE mensajes (
+    id INT(11) NOT NULL AUTO_INCREMENT,
+    nombre VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    telefono VARCHAR(20),
+    mensaje TEXT NOT NULL,
+    fecha TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+);
